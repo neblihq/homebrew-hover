@@ -8,7 +8,7 @@
 class Nebli < Formula
   desc "Drone relay CLI for Nebli"
   homepage "https://nebli.ai"
-  version "1.10.0"
+  version "1.10.1"
 
   on_macos do
     # The darwin binaries need macOS 14 (their minos): brew stops on an older
@@ -17,24 +17,24 @@ class Nebli < Formula
 
     on_arm do
       url "https://downloads.nebli.ai/cli/versions/v#{version}/nebli-darwin-arm64.tar.gz"
-      sha256 "109fe2e44c02a2b3e4cb15f9e64a6cd46e226e28563057ee1c223ea6329618cd"
+      sha256 "208210d0e5f9d5bcaf41a194d1a0eb0ecb8894e2fc6f272e46b79d5cfe5250f5"
     end
 
     on_intel do
       url "https://downloads.nebli.ai/cli/versions/v#{version}/nebli-darwin-amd64.tar.gz"
-      sha256 "3b41dc6acbd8c2cdb45aee39969df4aa69eb74991387ed9ff0ee4c15ee519acb"
+      sha256 "d650a70ca15f8ee7a9b7036a97297eae01b10b650cce89906e34224977f6455e"
     end
   end
 
   on_linux do
     on_intel do
       url "https://downloads.nebli.ai/cli/versions/v#{version}/nebli-linux-amd64.tar.gz"
-      sha256 "33bc130211b51ac755a28262ffd533c8b8b610734f2ae6ead3c5857935127a91"
+      sha256 "4757a6ccdefc2c2c8de87fdbe1603703105a67680d012940f4fcb8429e94b52f"
     end
 
     on_arm do
       url "https://downloads.nebli.ai/cli/versions/v#{version}/nebli-linux-arm64.tar.gz"
-      sha256 "35e90605cf25af78f629333a2d91e8c85cd63925537aee9f9912ac362f48df91"
+      sha256 "c787f3a6e8f6c06b53f54e359ddaad377b05723ff6e9688e99407a79383c8cb1"
     end
   end
 
